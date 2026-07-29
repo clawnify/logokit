@@ -196,6 +196,37 @@ Two details worth knowing, both learned from the endpoints rather than their doc
 
 ---
 
+## Weight
+
+The index is what costs something. If you bundle, it's already free to avoid:
+
+```ts
+import { gstatic, normalize } from "@clawnify/logokit"; // 636 B gzipped
+import { logo } from "@clawnify/logokit";               // 109 KB gzipped
+```
+
+Tree-shaking drops the index when nothing references it. Node and Workers don't
+tree-shake, though — they evaluate the whole module graph on import, so the main
+entry costs a few ms and ~1.4 MB of heap per cold start whether or not you ever
+resolve a brand.
+
+If favicons are genuinely all you want, take the raster-only entry:
+
+```ts
+import { logo } from "@clawnify/logokit/gstatic";
+
+logo("stripe.com"); // { format: "png", source: "gstatic", verified: false }
+```
+
+Same favicon tier, same size-snapping, same `fetchLogo` status check — it just
+never loads the index (~186 KB heap instead of ~1.4 MB). It resolves domains
+only; brand names need the index by definition.
+
+Prefer the main entry unless you've measured and care. Vectors where they exist
+are the reason this library exists.
+
+---
+
 ## Licensing
 
 The code is **MIT**.
