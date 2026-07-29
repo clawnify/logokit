@@ -1,0 +1,61 @@
+{
+  "name": "logokit",
+  "version": "0.1.0",
+  "description": "Brand logos as SVG, with a raster fallback for everything else. 6,492 vectors, offline resolution, zero dependencies.",
+  "keywords": [
+    "logo",
+    "logos",
+    "brand",
+    "svg",
+    "favicon",
+    "icons",
+    "brand-icons"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clawnify/logokit.git"
+  },
+  "homepage": "https://github.com/clawnify/logokit#readme",
+  "bugs": "https://github.com/clawnify/logokit/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./meta": {
+      "types": "./dist/meta.d.ts",
+      "default": "./dist/meta.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "logokit": "./bin/logokit.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:index": "node scripts/build-index.mjs",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "LOGOKIT_LIVE=1 node --test test/live.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "packageManager": "pnpm@11.10.0"
+}

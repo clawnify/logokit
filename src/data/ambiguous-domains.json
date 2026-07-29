@@ -1,0 +1,286 @@
+[
+  {
+    "host": "cncf-branding.netlify.app",
+    "count": 6
+  },
+  {
+    "host": "khronos.org",
+    "count": 6
+  },
+  {
+    "host": "developers.google.com",
+    "count": 6
+  },
+  {
+    "host": "partnermarketinghub.withgoogle.com",
+    "count": 6
+  },
+  {
+    "host": "atlassian.design",
+    "count": 5
+  },
+  {
+    "host": "stellantis.com",
+    "count": 5
+  },
+  {
+    "host": "sonarsource.com",
+    "count": 5
+  },
+  {
+    "host": "autodesk.com",
+    "count": 4
+  },
+  {
+    "host": "workspace.google.com",
+    "count": 4
+  },
+  {
+    "host": "w3.org",
+    "count": 4
+  },
+  {
+    "host": "affinity.serif.com",
+    "count": 3
+  },
+  {
+    "host": "alibabagroup.com",
+    "count": 3
+  },
+  {
+    "host": "design.ubuntu.com",
+    "count": 3
+  },
+  {
+    "host": "colab.research.google.com",
+    "count": 3
+  },
+  {
+    "host": "dotnet.microsoft.com",
+    "count": 3
+  },
+  {
+    "host": "es.wikipedia.org",
+    "count": 3
+  },
+  {
+    "host": "adoption.microsoft.com",
+    "count": 3
+  },
+  {
+    "host": "stackoverflow.com",
+    "count": 3
+  },
+  {
+    "host": "company.wolfram.com",
+    "count": 3
+  },
+  {
+    "host": "united-internet.de",
+    "count": 2
+  },
+  {
+    "host": "developer.android.com",
+    "count": 2
+  },
+  {
+    "host": "aquasec.com",
+    "count": 2
+  },
+  {
+    "host": "blackmagicdesign.com",
+    "count": 2
+  },
+  {
+    "host": "bnbchain.org",
+    "count": 2
+  },
+  {
+    "host": "freebsdfoundation.org",
+    "count": 2
+  },
+  {
+    "host": "cdprojekt.com",
+    "count": 2
+  },
+  {
+    "host": "edition.cnn.com",
+    "count": 2
+  },
+  {
+    "host": "cockroachlabs.com",
+    "count": 2
+  },
+  {
+    "host": "about.sourcegraph.com",
+    "count": 2
+  },
+  {
+    "host": "cycling74.com",
+    "count": 2
+  },
+  {
+    "host": "digikala.com",
+    "count": 2
+  },
+  {
+    "host": "lumalabs.ai",
+    "count": 2
+  },
+  {
+    "host": "orm.drizzle.team",
+    "count": 2
+  },
+  {
+    "host": "design.duolingo.com",
+    "count": 2
+  },
+  {
+    "host": "embark-studios.com",
+    "count": 2
+  },
+  {
+    "host": "emberjs.com",
+    "count": 2
+  },
+  {
+    "host": "esotericsoftware.com",
+    "count": 2
+  },
+  {
+    "host": "en.facebookbrand.com",
+    "count": 2
+  },
+  {
+    "host": "fcaci.com",
+    "count": 2
+  },
+  {
+    "host": "fontawesome.com",
+    "count": 2
+  },
+  {
+    "host": "git.savannah.gnu.org",
+    "count": 2
+  },
+  {
+    "host": "assistant.google.com",
+    "count": 2
+  },
+  {
+    "host": "calendar.google.com",
+    "count": 2
+  },
+  {
+    "host": "chat.google.com",
+    "count": 2
+  },
+  {
+    "host": "meet.google.com",
+    "count": 2
+  },
+  {
+    "host": "ai.google",
+    "count": 2
+  },
+  {
+    "host": "play.google.com",
+    "count": 2
+  },
+  {
+    "host": "search.google.com",
+    "count": 2
+  },
+  {
+    "host": "sheets.google.com",
+    "count": 2
+  },
+  {
+    "host": "sites.google.com",
+    "count": 2
+  },
+  {
+    "host": "slides.google.com",
+    "count": 2
+  },
+  {
+    "host": "foundry.com",
+    "count": 2
+  },
+  {
+    "host": "apps.kde.org",
+    "count": 2
+  },
+  {
+    "host": "global.kfc.com",
+    "count": 2
+  },
+  {
+    "host": "marvel.com",
+    "count": 2
+  },
+  {
+    "host": "csa-iot.org",
+    "count": 2
+  },
+  {
+    "host": "modelcontextprotocol.io",
+    "count": 2
+  },
+  {
+    "host": "about.meta.com",
+    "count": 2
+  },
+  {
+    "host": "npmjs.com",
+    "count": 2
+  },
+  {
+    "host": "redhat.com",
+    "count": 2
+  },
+  {
+    "host": "get.opensuse.org",
+    "count": 2
+  },
+  {
+    "host": "paramount.com",
+    "count": 2
+  },
+  {
+    "host": "passportjs.org",
+    "count": 2
+  },
+  {
+    "host": "piaggiogroup.com",
+    "count": 2
+  },
+  {
+    "host": "r-project.org",
+    "count": 2
+  },
+  {
+    "host": "rapidapi.com",
+    "count": 2
+  },
+  {
+    "host": "saltproject.io",
+    "count": 2
+  },
+  {
+    "host": "partner.steamgames.com",
+    "count": 2
+  },
+  {
+    "host": "take2games.com",
+    "count": 2
+  },
+  {
+    "host": "styleguide.torproject.org",
+    "count": 2
+  },
+  {
+    "host": "typestrong.org",
+    "count": 2
+  }
+]
