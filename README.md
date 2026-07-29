@@ -1,13 +1,13 @@
-# logokit
+# @clawnify/logokit
 
 Brand logos as **SVG**, with a raster fallback for everything else.
 
 ```bash
-npm i logokit
+npm i @clawnify/logokit
 ```
 
 ```ts
-import { logo } from "logokit";
+import { logo } from "@clawnify/logokit";
 
 logo("stripe.com");
 // { url: "https://thesvg.org/icons/stripe/default.svg",
@@ -93,7 +93,7 @@ Use this when you need to know before rendering — embedding in a PDF, an email
 Imported separately so URL-only callers don't pay for it:
 
 ```ts
-import { meta } from "logokit/meta";
+import { meta } from "@clawnify/logokit/meta";
 
 meta("stripe"); // { slug, title: "Stripe", hex: "635BFF", license: "CC0-1.0" }
 ```
@@ -107,7 +107,7 @@ Also exported from the main entry: `variantsOf(slug)`, `hasVariant(slug, variant
 Replaces the favicon helper most projects end up writing by hand:
 
 ```tsx
-import { logo } from "logokit";
+import { logo } from "@clawnify/logokit";
 import { useState } from "react";
 
 export function BrandMark({ domain, size = 16 }: { domain?: string | null; size?: number }) {
@@ -135,12 +135,12 @@ Known brands render as crisp SVG at any size; the rest degrade to a favicon. Bot
 ## CLI
 
 ```bash
-$ npx logokit stripe.com
+$ npx @clawnify/logokit stripe.com
 https://thesvg.org/icons/stripe/default.svg
 svg · thesvg · license: CC0-1.0
 
-$ npx logokit "Hugging Face" --vector
-$ npx logokit github.com --variant mono --json
+$ npx @clawnify/logokit "Hugging Face" --vector
+$ npx @clawnify/logokit github.com --variant mono --json
 ```
 
 Exits `1` when nothing is found, so it composes in scripts.
@@ -152,7 +152,7 @@ Exits `1` when nothing is found, so it composes in scripts.
 A provider is a plain object, and the chain is an ordered array. Adding a source is a local change — there's no registry to register with.
 
 ```ts
-import { logo, lookup, gstatic } from "logokit";
+import { logo, lookup, gstatic } from "@clawnify/logokit";
 
 // Simple Icons — CC0, keyed by the same slugs
 const simpleIcons = {
@@ -205,7 +205,7 @@ The code is **MIT**.
 That field is exposed so you can act on it:
 
 ```ts
-import { meta } from "logokit/meta";
+import { meta } from "@clawnify/logokit/meta";
 meta("stripe").license; // "CC0-1.0"
 ```
 

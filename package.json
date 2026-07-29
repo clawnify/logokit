@@ -1,5 +1,5 @@
 {
-  "name": "logokit",
+  "name": "@clawnify/logokit",
   "version": "0.1.0",
   "description": "Brand logos as SVG, with a raster fallback for everything else. 6,492 vectors, offline resolution, zero dependencies.",
   "keywords": [
@@ -33,7 +33,7 @@
   },
   "types": "./dist/index.d.ts",
   "bin": {
-    "logokit": "./bin/logokit.mjs"
+    "logokit": "bin/logokit.mjs"
   },
   "files": [
     "dist",
@@ -44,6 +44,9 @@
   ],
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build:index": "node scripts/build-index.mjs",
