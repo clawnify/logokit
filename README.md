@@ -122,13 +122,39 @@ export function BrandMark({ domain, size = 16 }: { domain?: string | null; size?
       width={size}
       height={size}
       loading="lazy"
-      onError={() => setFailed(true)}
+      onError={(e) => {
+        // Step down the chain before giving up — see "Staleness" below.
+        if (hit.fallback) e.currentTarget.src = hit.fallback.url;
+        else setFailed(true);
+      }}
     />
   );
 }
 ```
 
-Known brands render as crisp SVG at any size; the rest degrade to a favicon. Both fire `onError` on a miss, so one fallback path covers both.
+Known brands render as crisp SVG at any size; the rest degrade to a favicon.
+
+---
+
+## Staleness
+
+The index is a snapshot of a registry that moves — upstream added brands on 25 separate days in the last fortnight. That's mostly harmless: a brand added after your version shipped simply isn't found, and resolution falls through to the favicon tier on its own.
+
+The case that isn't harmless is a brand **renamed** upstream. Resolution still succeeds against the stale index, and the URL 404s. Nothing synchronous can detect that — `logo()` does no I/O by design.
+
+So every result carries the rest of the chain:
+
+```ts
+const hit = logo("stripe.com");
+hit.url;             // theSVG vector
+hit.fallback.url;    // the favicon, if the vector is dead
+```
+
+Wire `fallback` into `onError` and a stale entry degrades to a favicon instead of to a blank space. `fetchLogo()` already handles this itself — it verifies each provider and walks past any that fails.
+
+`fallback` is absent when nothing else can serve the query: with `format: "vector"` (raster is excluded on purpose), or for a brand-name query, since the favicon tier needs a domain.
+
+Upgrading the package refreshes the index. `npm run build:index` regenerates it against the live registry if you'd rather not wait for a release.
 
 ---
 

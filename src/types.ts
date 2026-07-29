@@ -62,6 +62,26 @@ export interface Logo {
    * providers that cannot be proven offline. `fetchLogo()` reports `true`.
    */
   verified: boolean;
+  /**
+   * What the next provider in the chain would have returned, resolved
+   * recursively. Present whenever another provider can serve this query.
+   *
+   * `url` can be wrong even when resolution succeeded: the bundled index is a
+   * snapshot, so a brand renamed upstream still resolves here and then 404s.
+   * Nothing synchronous can detect that, and without somewhere to fall back an
+   * `onError` handler can only hide the image — turning a stale entry into a
+   * missing logo rather than a favicon.
+   *
+   * ```tsx
+   * <img
+   *   src={hit.url}
+   *   onError={(e) => {
+   *     if (hit.fallback) e.currentTarget.src = hit.fallback.url;
+   *   }}
+   * />
+   * ```
+   */
+  fallback?: Logo;
 }
 
 /** A logo plus its downloaded bytes. Returned by `fetchLogo`. */

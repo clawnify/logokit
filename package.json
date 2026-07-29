@@ -1,6 +1,6 @@
 {
   "name": "@clawnify/logokit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Brand logos as SVG, with a raster fallback for everything else. 6,492 vectors, offline resolution, zero dependencies.",
   "keywords": [
     "logo",

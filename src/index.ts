@@ -50,11 +50,21 @@ export function logo(input: string, options: ResolveOptions = {}): Logo | null {
     size: options.size ?? 128,
   };
 
-  for (const provider of chain(options)) {
-    const hit = provider.resolve(query, resolveOpts);
-    if (hit) return hit;
-  }
-  return null;
+  // Attach the rest of the chain as `fallback`. Resolution succeeding doesn't
+  // mean the URL is live — the bundled index is a snapshot, and a brand renamed
+  // upstream still resolves here. Handing the caller the next candidate is the
+  // only way a synchronous API can degrade to a favicon instead of to nothing.
+  const walk = (providers: Provider[]): Logo | null => {
+    for (let i = 0; i < providers.length; i++) {
+      const hit = providers[i].resolve(query, resolveOpts);
+      if (!hit) continue;
+      const fallback = walk(providers.slice(i + 1));
+      return fallback ? { ...hit, fallback } : hit;
+    }
+    return null;
+  };
+
+  return walk(chain(options));
 }
 
 /** Just the URL, for callers that don't need the metadata. */

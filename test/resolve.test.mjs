@@ -249,3 +249,44 @@ test("hex is either 6 hex digits or null, never a partial string", () => {
 test("fetchLogo rejects empty input without touching the network", async () => {
   assert.equal(await fetchLogo(""), null);
 });
+
+// ---------------------------------------------------------------------------
+// Stale-index degradation. The bundled index is a snapshot; upstream renames
+// slugs (rarely, but it happens). Resolution still succeeds and the URL 404s.
+// Nothing synchronous can detect that, so the rest of the chain rides along.
+// ---------------------------------------------------------------------------
+test("a vector hit carries the raster tier as fallback", () => {
+  const hit = logo("stripe.com");
+  assert.equal(hit.source, "thesvg");
+  assert.equal(hit.fallback?.source, "gstatic");
+  assert.equal(hit.fallback?.format, "png");
+});
+
+test("the last provider has no fallback", () => {
+  const hit = logo("khronos.org"); // ambiguous upstream -> raster tier directly
+  assert.equal(hit.source, "gstatic");
+  assert.equal(hit.fallback, undefined);
+});
+
+test("fallback chains recursively through a longer chain", () => {
+  const stub = (name) => ({
+    name, vector: true,
+    resolve: (q) => (lookup(q) ? { url: `https://${name}.test/x.svg`, format: "svg", vector: true, source: name, verified: false } : null),
+  });
+  const hit = logo("stripe.com", { providers: [stub("a"), stub("b"), gstatic()] });
+  assert.equal(hit.source, "a");
+  assert.equal(hit.fallback.source, "b");
+  assert.equal(hit.fallback.fallback.source, "gstatic");
+});
+
+test("format:'vector' does not smuggle a raster in via fallback", () => {
+  const hit = logo("stripe.com", { format: "vector" });
+  assert.equal(hit.fallback, undefined);
+});
+
+test("a name-only query has no raster fallback to offer", () => {
+  // gstatic needs a domain, so there is genuinely nothing behind theSVG here.
+  const hit = logo("Hugging Face");
+  assert.equal(hit.source, "thesvg");
+  assert.equal(hit.fallback, undefined);
+});
