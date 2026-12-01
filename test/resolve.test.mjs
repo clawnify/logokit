@@ -204,7 +204,7 @@ test("a custom provider slots in without touching the library", () => {
 });
 
 test("defaultProviders is vector-then-raster", () => {
-  assert.deepEqual(defaultProviders().map((p) => p.name), ["thesvg", "gstatic"]);
+  assert.deepEqual(defaultProviders().map((p) => p.name), ["logokit", "thesvg", "gstatic"]);
 });
 
 // ---------------------------------------------------------------------------

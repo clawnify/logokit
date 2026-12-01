@@ -1,4 +1,5 @@
 import { normalize } from "./normalize.js";
+import { curated } from "./providers/curated.js";
 import { gstatic } from "./providers/gstatic.js";
 import { theSVG } from "./providers/thesvg.js";
 import type { FetchedLogo, Logo, Provider, ResolveOptions } from "./types.js";
@@ -12,13 +13,17 @@ export type {
   ResolveOptions,
   Variant,
 } from "./types.js";
+export { curated, curatedVariant, CURATED } from "./providers/curated.js";
 export { gstatic, GSTATIC_SIZES } from "./providers/gstatic.js";
 export { theSVG, THESVG_ORIGIN, THESVG_JSDELIVR } from "./providers/thesvg.js";
 export { normalize, fold, domainCandidates } from "./normalize.js";
 export { allSlugs, hasVariant, lookup, size as brandCount, variantsOf } from "./registry.js";
 
-/** theSVG for real vectors, Google's favicon service for everything else. */
-export const defaultProviders = (): Provider[] => [theSVG(), gstatic()];
+/**
+ * logokit's own marks for the few variants upstream lacks, theSVG for real
+ * vectors, Google's favicon service for everything else.
+ */
+export const defaultProviders = (): Provider[] => [curated(), theSVG(), gstatic()];
 
 function chain(options: ResolveOptions): Provider[] {
   const providers = options.providers ?? defaultProviders();

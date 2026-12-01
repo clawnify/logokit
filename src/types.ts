@@ -23,7 +23,9 @@ export type Variant =
   | "logo"
   | "16"
   | "32"
-  | "64";
+  | "64"
+  /** Shipped by logokit itself (see providers/curated.ts), not by theSVG. */
+  | "solid";
 
 /** A normalized lookup request. Exactly one of `domain` / `name` drives a hit. */
 export interface Query {

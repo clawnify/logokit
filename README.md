@@ -203,8 +203,11 @@ Add an optional `verify(response) → boolean` to reject responses that look suc
 
 | Provider | Coverage | Format | Key |
 |---|---|---|---|
+| `curated()` | variants logokit ships itself (`whatsapp` `solid`) | **SVG**, inline `data:` URL | none |
 | `theSVG()` | 6,492 brands | **SVG** | none |
 | `gstatic()` | any live domain | PNG | none |
+
+`curated()` answers only a variant it ships, so it sits first in the default chain and everything else falls through. It exists for marks that are missing or broken upstream: theSVG's WhatsApp `default` leaves the phone unfilled, which renders black, so `logo("whatsapp", { variant: "solid" })` returns the brand's solid form, the bubble in WhatsApp green with a white phone. Pass `curated()` yourself when you build your own chain.
 
 `theSVG({ origin })` accepts a different origin — a jsDelivr mirror is exported as `THESVG_JSDELIVR`, or point it at your own copy of the icon tree.
 
@@ -272,7 +275,7 @@ If you redistribute marks, or modify them, check that value first. See [NOTICE.m
 
 ## Credits
 
-Vector artwork and the brand registry come from [**theSVG**](https://thesvg.org) ([glincker/thesvg](https://github.com/glincker/thesvg)). This package adds resolution, the fallback chain, and the provider interface — it does not host or modify the artwork.
+Vector artwork and the brand registry come from [**theSVG**](https://thesvg.org) ([glincker/thesvg](https://github.com/glincker/thesvg)). This package adds resolution, the fallback chain, and the provider interface. It does not host theSVG's artwork; the few marks `curated()` ships are built from theSVG's paths and say so in `src/providers/curated.ts`.
 
 Refresh the bundled index against the current registry with:
 

@@ -1,5 +1,9 @@
 [
   {
+    "host": "atlassian.design",
+    "count": 7
+  },
+  {
     "host": "cncf-branding.netlify.app",
     "count": 6
   },
@@ -16,16 +20,16 @@
     "count": 6
   },
   {
-    "host": "atlassian.design",
-    "count": 5
-  },
-  {
     "host": "stellantis.com",
     "count": 5
   },
   {
     "host": "sonarsource.com",
     "count": 5
+  },
+  {
+    "host": "alibabagroup.com",
+    "count": 4
   },
   {
     "host": "autodesk.com",
@@ -40,11 +44,11 @@
     "count": 4
   },
   {
-    "host": "affinity.serif.com",
+    "host": "united-internet.de",
     "count": 3
   },
   {
-    "host": "alibabagroup.com",
+    "host": "affinity.serif.com",
     "count": 3
   },
   {
@@ -64,7 +68,19 @@
     "count": 3
   },
   {
+    "host": "about.meta.com",
+    "count": 3
+  },
+  {
     "host": "adoption.microsoft.com",
+    "count": 3
+  },
+  {
+    "host": "npmjs.com",
+    "count": 3
+  },
+  {
+    "host": "redhat.com",
     "count": 3
   },
   {
@@ -76,7 +92,7 @@
     "count": 3
   },
   {
-    "host": "united-internet.de",
+    "host": "alistgo.com",
     "count": 2
   },
   {
@@ -88,11 +104,35 @@
     "count": 2
   },
   {
+    "host": "brand.autodesk.com",
+    "count": 2
+  },
+  {
+    "host": "press.avast.com",
+    "count": 2
+  },
+  {
+    "host": "bestbuy.com",
+    "count": 2
+  },
+  {
+    "host": "brand.bitdefender.com",
+    "count": 2
+  },
+  {
     "host": "blackmagicdesign.com",
     "count": 2
   },
   {
     "host": "bnbchain.org",
+    "count": 2
+  },
+  {
+    "host": "bohemia.net",
+    "count": 2
+  },
+  {
+    "host": "bookstackapp.com",
     "count": 2
   },
   {
@@ -112,11 +152,31 @@
     "count": 2
   },
   {
+    "host": "app.codeship.com",
+    "count": 2
+  },
+  {
     "host": "about.sourcegraph.com",
     "count": 2
   },
   {
+    "host": "cdn.credly.com",
+    "count": 2
+  },
+  {
+    "host": "support.crowdin.com",
+    "count": 2
+  },
+  {
     "host": "cycling74.com",
+    "count": 2
+  },
+  {
+    "host": "bahn.de",
+    "count": 2
+  },
+  {
+    "host": "wiki.diasporafoundation.org",
     "count": 2
   },
   {
@@ -144,6 +204,14 @@
     "count": 2
   },
   {
+    "host": "epicgames.com",
+    "count": 2
+  },
+  {
+    "host": "play.esea.net",
+    "count": 2
+  },
+  {
     "host": "esotericsoftware.com",
     "count": 2
   },
@@ -152,11 +220,39 @@
     "count": 2
   },
   {
+    "host": "corporate.faceit.com",
+    "count": 2
+  },
+  {
+    "host": "fandomdesignsystem.com",
+    "count": 2
+  },
+  {
+    "host": "assets.fastly.com",
+    "count": 2
+  },
+  {
+    "host": "docs.fedoraproject.org",
+    "count": 2
+  },
+  {
     "host": "fcaci.com",
     "count": 2
   },
   {
+    "host": "docs.firefly-iii.org",
+    "count": 2
+  },
+  {
     "host": "fontawesome.com",
+    "count": 2
+  },
+  {
+    "host": "news.gandi.net",
+    "count": 2
+  },
+  {
+    "host": "gatsbyjs.org",
     "count": 2
   },
   {
@@ -204,6 +300,34 @@
     "count": 2
   },
   {
+    "host": "getgrav.org",
+    "count": 2
+  },
+  {
+    "host": "hackthebox.com",
+    "count": 2
+  },
+  {
+    "host": "joinhandshake.com",
+    "count": 2
+  },
+  {
+    "host": "brandcentral.hp.com",
+    "count": 2
+  },
+  {
+    "host": "e.huawei.com",
+    "count": 2
+  },
+  {
+    "host": "support.humblebundle.com",
+    "count": 2
+  },
+  {
+    "host": "docs.joomla.org",
+    "count": 2
+  },
+  {
     "host": "foundry.com",
     "count": 2
   },
@@ -212,11 +336,35 @@
     "count": 2
   },
   {
+    "host": "docs.keeper.io",
+    "count": 2
+  },
+  {
     "host": "global.kfc.com",
     "count": 2
   },
   {
+    "host": "more.ko-fi.com",
+    "count": 2
+  },
+  {
+    "host": "join-lemmy.org",
+    "count": 2
+  },
+  {
+    "host": "news.lenovo.com",
+    "count": 2
+  },
+  {
+    "host": "fecdn.luogu.com.cn",
+    "count": 2
+  },
+  {
     "host": "marvel.com",
+    "count": 2
+  },
+  {
+    "host": "joinmastodon.org",
     "count": 2
   },
   {
@@ -228,19 +376,51 @@
     "count": 2
   },
   {
-    "host": "about.meta.com",
+    "host": "mercadolibre.com",
     "count": 2
   },
   {
-    "host": "npmjs.com",
+    "host": "copilot.microsoft.com",
     "count": 2
   },
   {
-    "host": "redhat.com",
+    "host": "minecraft.net",
+    "count": 2
+  },
+  {
+    "host": "misskey-hub.net",
+    "count": 2
+  },
+  {
+    "host": "brand.mozilla.com",
+    "count": 2
+  },
+  {
+    "host": "developers.naver.com",
+    "count": 2
+  },
+  {
+    "host": "brand.nexon.com",
+    "count": 2
+  },
+  {
+    "host": "nicovideo.jp",
+    "count": 2
+  },
+  {
+    "host": "us.norton.com",
+    "count": 2
+  },
+  {
+    "host": "docs.opencollective.com",
     "count": 2
   },
   {
     "host": "get.opensuse.org",
+    "count": 2
+  },
+  {
+    "host": "paloaltonetworks.com",
     "count": 2
   },
   {
@@ -252,7 +432,39 @@
     "count": 2
   },
   {
+    "host": "joinpeertube.org",
+    "count": 2
+  },
+  {
     "host": "piaggiogroup.com",
+    "count": 2
+  },
+  {
+    "host": "policies.pixiv.net",
+    "count": 2
+  },
+  {
+    "host": "brand.plex.tv",
+    "count": 2
+  },
+  {
+    "host": "getpostman.com",
+    "count": 2
+  },
+  {
+    "host": "postmarkapp.com",
+    "count": 2
+  },
+  {
+    "host": "privateinternetaccess.com",
+    "count": 2
+  },
+  {
+    "host": "help.qiita.com",
+    "count": 2
+  },
+  {
+    "host": "marketing.qnap.com",
     "count": 2
   },
   {
@@ -260,7 +472,27 @@
     "count": 2
   },
   {
+    "host": "global.rakuten.com",
+    "count": 2
+  },
+  {
     "host": "rapidapi.com",
+    "count": 2
+  },
+  {
+    "host": "press.razer.com",
+    "count": 2
+  },
+  {
+    "host": "store.ring.com",
+    "count": 2
+  },
+  {
+    "host": "press.robinhood.com",
+    "count": 2
+  },
+  {
+    "host": "rockstargames.com",
     "count": 2
   },
   {
@@ -268,11 +500,35 @@
     "count": 2
   },
   {
+    "host": "ultraviolet.scaleway.com",
+    "count": 2
+  },
+  {
+    "host": "de.seafile.com",
+    "count": 2
+  },
+  {
+    "host": "squareup.com",
+    "count": 2
+  },
+  {
+    "host": "store.steampowered.com",
+    "count": 2
+  },
+  {
     "host": "partner.steamgames.com",
     "count": 2
   },
   {
+    "host": "on.substack.com",
+    "count": 2
+  },
+  {
     "host": "take2games.com",
+    "count": 2
+  },
+  {
+    "host": "tcs.com",
     "count": 2
   },
   {
@@ -281,6 +537,54 @@
   },
   {
     "host": "typestrong.org",
+    "count": 2
+  },
+  {
+    "host": "ui.com",
+    "count": 2
+  },
+  {
+    "host": "uptime.kuma.pet",
+    "count": 2
+  },
+  {
+    "host": "press.vimeo.com",
+    "count": 2
+  },
+  {
+    "host": "myvmware.workspaceair.com",
+    "count": 2
+  },
+  {
+    "host": "web.vodafone.com.eg",
+    "count": 2
+  },
+  {
+    "host": "hello.vrchat.com",
+    "count": 2
+  },
+  {
+    "host": "wpengine.com",
+    "count": 2
+  },
+  {
+    "host": "mi.com",
+    "count": 2
+  },
+  {
+    "host": "dev.xing.com",
+    "count": 2
+  },
+  {
+    "host": "xyz.am",
+    "count": 2
+  },
+  {
+    "host": "ai.yandex.com",
+    "count": 2
+  },
+  {
+    "host": "brandland.zendesk.com",
     "count": 2
   }
 ]
